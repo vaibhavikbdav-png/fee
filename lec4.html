@@ -1,0 +1,64 @@
+<html lang="en">
+    <head>
+        <title>document</title>
+        <style>
+            .box{
+                height:300px;
+                width: 100px;
+                border: 2px solid red;
+                margin-left:100px;
+                display: grid;
+                /*display:flex;*/
+                /*flex-direction: column;*/
+                /* column reverse se 1,2,3,4,5 ki jgh 5,4,3,2,1 ayega*/
+                /*justify-content: center;*/
+                /*(main axis pr work)>*/
+                align-items:center ;
+                /* flex end se sara content childbox vala niche shift hojeaga*/
+                /*(works on cross axis)*/
+                grid-template-rows: 100px 100ppx 200px;
+            }
+            .childbox{
+                width:30px;
+                height: 50px;
+                border: 5px solid black;
+                gap :10px;
+            }
+            .logo{
+                height: 50px;
+                width:auto;
+                border: 8px solid black;
+                margin-top: 0.5%;
+            }
+            .nav{     
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                background-color: black;
+                color: white;
+                padding: 10px 20px;
+             }
+            
+        </style>
+    </head>
+    <body>
+        <nav>
+            <div class ="logo">NAVIGATION</div>
+            <div class="navigation">
+            
+                    <a href="">Home</a>
+                    <a href="">About</a>
+                    <a href="">Services</a>
+                    <a href="">Contact</a>
+
+            </div>
+        </nav>
+        <div class="box">
+            <div class="childbox">1</div>
+            <div class="childbox">2</div>
+            <div class="childbox">3</div>
+            <div class="childbox">4</div>
+            <div class="childbox">5</div>
+        </div>
+    </body>
+</html>
